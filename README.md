@@ -58,28 +58,27 @@ Key points:
 ---
 
 ## TABULATION LED Characteristics (850 nm)
+<img width="1280" height="1138" alt="WhatsApp Image 2026-12-09 at 10 36 12 PM" src="https://github.com/user-attachments/assets/fd19c039-fb92-4e2a-9d8c-31f70df88463" />
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
 
-<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
 ## TABULATION LASER Characteristics (1310 nm)
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
----
+<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
+
+
+<img width="1280" height="1076" alt="WhatsApp Image 2026-12-09 at 10 37 25 PM" src="https://github.com/user-attachments/assets/b80f076b-b7d6-4038-9372-140789fd66a0" />
+
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
 
----
+
+<img width="975" height="1280" alt="WhatsApp Image 2026-12-09 at 10 36 32 PM" src="https://github.com/user-attachments/assets/70aaf3f5-721a-4b1c-b2d8-7133bc0cc25e" />
+
+
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-09 at 10 38 07 PM" src="https://github.com/user-attachments/assets/bd5a96ed-4044-436a-a20d-2a53ea473907" />
+
+
 
 ## RESULT
 - The VI characteristics of the fiber optic LED and LASER were studied.  
