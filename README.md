@@ -61,7 +61,7 @@ Key points:
 <img width="1280" height="1138" alt="WhatsApp Image 2026-12-09 at 10 36 12 PM" src="https://github.com/user-attachments/assets/fd19c039-fb92-4e2a-9d8c-31f70df88463" />
 
 
-
+ 
 ## TABULATION LASER Characteristics (1310 nm)
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
